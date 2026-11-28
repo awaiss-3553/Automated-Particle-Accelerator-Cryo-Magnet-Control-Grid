@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1795878751 source:c:\users\user\downloads\automated-particle-accelerator-cryo-magnet-control-grid\main.cpp
+	<iostream>
+	<string>
+	<iomanip>
+
